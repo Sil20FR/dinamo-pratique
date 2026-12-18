@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#19374d"><meta name="description" content="Calcul d’itinéraires Dinamo hors ligne">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icone.svg" type="image/svg+xml">
+<title>Dinamo Pratique Mobile</title><link rel="stylesheet" href="./style.css"></head>
+<body><header><div class="brand"><span class="logo">D</span><div><h1>DINAMO PRATIQUE</h1><small>Itinéraires entre arrêts • Sans horaires</small></div></div></header>
+<main><section class="search card" aria-label="Recherche d’itinéraire">
+<div class="field"><label for="depart">Départ</label><input id="depart" type="search" autocomplete="off" spellcheck="false" placeholder="Nom d’arrêt ou lieu connu" aria-autocomplete="list" aria-controls="suggestions-depart"><div id="suggestions-depart" class="suggestions" role="listbox" hidden></div></div>
+<div class="field"><label for="arrivee">Arrivée</label><input id="arrivee" type="search" autocomplete="off" spellcheck="false" placeholder="Où voulez-vous aller ?" aria-autocomplete="list" aria-controls="suggestions-arrivee"><div id="suggestions-arrivee" class="suggestions" role="listbox" hidden></div></div>
+<div class="actions"><button id="calculer" class="primary">Calculer l’itinéraire</button><button id="inverser" type="button">⇄ Inverser</button></div>
+<div class="options"><label><input type="checkbox" id="grand"> Grands caractères (A+)</label><button id="imprimer" type="button" disabled>Imprimer / PDF</button></div>
+</section><section id="resultat" aria-live="polite" class="result card"><p class="hint">Choisissez deux arrêts. La recherche accepte aussi les noms d’usage : « Décathlon », « Leclerc », « CPAM »…</p></section>
+<p class="foot">9 lignes • 139 arrêts • Les correspondances à pied et les horaires ne sont pas pris en compte.</p></main>
+<script src="./app.js" defer></script></body></html>

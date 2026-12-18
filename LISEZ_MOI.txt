@@ -1,0 +1,33 @@
+DINAMO PRATIQUE MOBILE — V001 (prototype PWA)
+
+Contenu : index.html, style.css, app.js, donnees.json, icone.svg,
+manifest.webmanifest, service-worker.js.
+
+IMPORTANT : ouvrir index.html directement depuis le disque ne suffit pas.
+La PWA doit être servie en HTTPS pour être installable et utilisable hors ligne.
+
+TEST SUR WINDOWS (avec Python installé)
+1. Décompresser le ZIP.
+2. Ouvrir une fenêtre de commandes dans le dossier Dinamo_Pratique_Mobile_V001.
+3. Taper : python -m http.server 8000
+4. Dans le navigateur du PC : http://localhost:8000
+Cette adresse localhost n'est PAS directement accessible sur un téléphone.
+
+TEST SUR ANDROID / iPHONE
+Publier le contenu du dossier sur un hébergement statique HTTPS (par exemple
+GitHub Pages, Netlify ou Cloudflare Pages). Ouvrir l'URL sur le téléphone.
+Android (Chrome) : menu du navigateur > Installer l'application / Ajouter à
+l'écran d'accueil.
+iPhone (Safari) : Partager > Sur l'écran d'accueil.
+Après une première visite en ligne et le chargement complet des fichiers,
+tester le fonctionnement en mode avion.
+
+Fonctions : autocomplétion par sous-chaîne et alias, calcul selon les 17 parcours
+orientés de la version Windows V009, couleurs des lignes, zébra de départ,
+damier d'arrivée, liste d'arrêts, grands caractères, impression / PDF via navigateur.
+
+Limites : pas d'horaires, de GPS, de correspondances à pied ni de temps de trajet.
+Pas encore de lien public hébergé. L'installation iOS dépend de Safari et de la
+version du système. L'impression mobile dépend du navigateur.
+
+Source des données : archive Dinamo_Pratique_V009.zip.
